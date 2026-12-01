@@ -71,9 +71,9 @@ export function AppLayout({ header }: { header?: ReactNode }) {
             </button>
             {header}
             <a
-              href="https://devvsam.com"
+              href="https://devvsam.com/?utm_source=stampstudio"
               target="_blank"
-              rel="noopener noreferrer"
+              rel="noopener"
               className="text-sm text-ink-soft transition-colors hover:text-ink"
             >
               by @devvsam
